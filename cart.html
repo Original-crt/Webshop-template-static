@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="main.css" rel="stylesheet">
+    <link rel="stylesheet" href="nyomtatas.css" media="print">
+    <link href="highcontrast.css" rel="stylesheet">
+    <title>Your Cart - TuumVeroo Webpage</title>
+</head>
+
+<body>
+    <div class="high-contrast">
+  <input type="checkbox" id="high-contrast">
+  <label for="high-contrast">High contrast mode</label>
+  </div>
+    <a class="skip" href="#content">skip to content</a>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">HOME</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="women.html">WOMEN</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="men.html">MEN</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sale.html">SALE</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="trending.html">TRENDING</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link current" href="cart.html">CART</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <h1 id="content">Your Cart</h1>
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-10 col-lg-6">
+                    <div class="border">
+                        <div id="cart-list">
+
+                        </div>
+
+                        <div>
+                            <span>Price:</span>
+                            <span id="sumText" class="sumText">$SumPrice</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-10 col-lg-6">
+                    <div class="border">
+                        <form id="order" action="mailto:hajdudavid2006@gmail.com" method="post">
+                            <div class="row">
+                                <div class="col-12 col-md-10 col-lg-6">
+                                    <div class="formItem">
+                                        <label for="name">Name:</label>
+                                            <input id="name" name="name" type="text" maxlength="30">
+                                        
+                                    </div>
+                                    <div class="formItem">
+                                        <label for="email">Email:</label>
+                                            <input id="email" name="email" type="email" maxlength="30">
+                                        
+                                    </div>
+                                    <div class="formItem">
+                                        <label for="adress">Address:</label>
+                                            <input id="adress" name="adress" type="text" maxlength="50">
+                                        
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-10 col-lg-6">
+                                    <div class="formItem">
+                                        <label for="zipcode">Zip Code:</label>
+                                            <input id="zipcode" name="zipcode" type="text" maxlength="10">
+                                        
+                                    </div>
+                                    <div class="formItem">
+                                        <label for="country">Country:</label>
+                                            <input id="country" name="country" type="text" maxlength="60">
+                                        
+                                    </div>
+                                    <div class="formItem">
+                                        <label for="city">City:</label>
+                                            <input id="city" name="city" type="text" maxlength="168"> <!--Mert valamiert van ilyen hosszú név-->
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-12 formItem">
+                                    <label for="note">Note:</label>
+                                    <textarea name="note" maxlength="100" rows="2" cols="30" id="note" form="order">Enter text...</textarea>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-12">
+                                    <p class="rating">Give us a rating:</p>
+                                    <input type="radio" id="star5" name="rating" value="5"><label
+                                        for="star5">5</label>
+                                    <input type="radio" id="star4" name="rating" value="4"><label
+                                        for="star4">4</label>
+                                    <input type="radio" id="star3" name="rating" value="3"><label
+                                        for="star3">3</label>
+                                    <input type="radio" id="star2" name="rating" value="2"><label
+                                        for="star2">2</label>
+                                    <input type="radio" id="star1" name="rating" value="1"><label
+                                        for="star1">1</label>
+                                </div>
+                            </div>
+                             <div class="row">
+                                <div class="col-12">
+                                    <input name="Newsletter" id="checkbox" type="checkbox"><label for="checkbox">Sign up to our newsletter</label>
+                                </div>
+                            </div>
+                        <button type="submit" id="submit-bt" form="order">Order</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="cart-text">
+            <h2>Shipping information</h2>
+            <p>We ship <b>globally</b>! Orders from hungary typically arrive within
+                <strong>3-5 business days</strong>, while international shipping can take <strong>7-14 business
+                    days</strong> depending on the processing.
+            </p>
+            <p>Shipping costs
+                are calculated at the final step of checkout.</p>
+            <h3>30 days return policy:</h3>
+            <p>Not the right size? No problem!</p>
+            <p>You can return the product within <strong>30 days</strong> of receiving it
+                without any explanation.</p>
+        </section>
+
+        <table>
+            <caption>
+                <details>
+                    <summary>Shipping time can vary depending on the country</summary>
+                    <P>Delivery times globally are calculated during checkout. Shipping times in hungary are shown
+                        above.</P>
+                </details>
+            </caption>
+            <thead>
+                <tr>
+                    <th scope="col" class="tableh">Method</th>
+                    <th scope="col" class="tableh">Estimated Delivery</th>
+                    <th scope="col" class="tableh">Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Standard</td>
+                    <td>3-5 Days</td>
+                    <td>5$</td>
+                </tr>
+                <tr>
+                    <td>Express</td>
+                    <td>1-2 Days</td>
+                    <td>12$</td>
+                </tr>
+                <tr>
+                    <td>Store Pickup</td>
+                    <td>Same Day</td>
+                    <td>Free</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </main>
+<footer>
+    <h2>Get in Touch</h2>
+    <p>Have a question or a specific vision in mind? I'd love to chat. Whether you're looking for a signature piece or just want to learn more about the process, I'm here to help you find a look that feels genuinely like you.</p>
+    <ul>
+      <li><b>The Studio:</b> <a target="_blank" href="https://www.google.hu/maps/place/Budapest,+Fogarasi+út,+1149/@47.5034279,19.1163035,17z/data=!3m1!4b1!4m15!1m8!3m7!1s0x4741c334d1d4cfc9:0x400c4290c1e1160!2sBudapest!3b1!8m2!3d47.497912!4d19.040235!16zL20vMDk1d18!3m5!1s0x4741dca14394295f:0xe35157932cd05a53!8m2!3d47.503428!4d19.1197477!16s%2Fg%2F11c6425rmc?entry=ttu&g_ep=EgoyMDI2MDUwNi4wIKXMDSoASAFQAw%3D%3D"> Budapest, Fogarasi út, 1149</a> </li>
+      <li><b>Email:</b> hello@tuumvero.com</li>
+      <li><b>Phone:</b> +36-501295355</li>
+      <li><b>Facebook:</b><a href="https://www.facebook.com/profile.php?id=100010985982650" target="_blank"> Tuum Veroo facebook</a>
+      <li><b>Instagram</b><a href="https://www.instagram.com/hajdu4564/" target="_blank"> Tuum Veroo Instagram</a>
+    </ul>
+  </footer>
+
+    <script>
+
+        var items = [];
+        var list = document.getElementById("cart-list");
+
+        load();
+
+        function load() {
+            var data = localStorage.getItem("cart")
+            var sum = document.getElementById("sumText");
+            if (data != null) {
+                items = JSON.parse(data);
+            }
+
+            var intSum = 0;
+            for (var i = 0; i < items.length; i++) {
+                intSum = intSum + parseInt(items[i].price);
+                list.innerHTML = list.innerHTML + `<div class="cartItem">
+                 <img src="${items[i].image}" class="cartItem" alt="${items[i].name}"> 
+                 <span class="cartItem" id="cartStyle1">${items[i].name}</span>
+                  <span class="cartItem" id="cartStyle2">${items[i].price}$</span>
+                <button class="cartItem" onclick="deleteItem(${i})">X</button> </div>`
+            }
+            sum.innerText = intSum + "$";
+        }
+        function deleteItem(i) {
+            items.splice(i, 1);
+            localStorage.setItem("cart", JSON.stringify(items));
+            list.innerHTML = '';
+            load();
+        }
+
+    </script>
+
+</body>
+
+</html>

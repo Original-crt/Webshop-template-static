@@ -1,0 +1,21 @@
+body:has(#high-contrast:checked) *{
+    background-color: black !important;
+    color: yellow !important;
+    background-image: none !important;
+}
+body:has(#high-contrast:checked) aside *{
+    background-color: black !important;
+    color: yellow !important;
+    background-image: none !important;
+    margin: 0;
+}
+body:has(#high-contrast:checked){
+    background-color: black !important;
+    color: yellow !important;
+    background-image: none !important;
+}
+body:has(#high-contrast:checked) .nav-link.current{
+    background-color: rgb(66, 66, 66) !important;
+    border-radius: 5px;
+    
+}

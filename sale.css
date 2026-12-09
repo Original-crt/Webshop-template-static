@@ -1,0 +1,12 @@
+
+#content1, #content2 {
+    display: none !important;
+}
+
+#btn1:checked ~ #content1 {
+    display: flex !important;
+}
+
+#btn2:checked ~ #content2 {
+    display: flex !important;
+}

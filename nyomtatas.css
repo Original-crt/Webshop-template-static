@@ -1,0 +1,43 @@
+body {
+    background-color: white !important;
+    color: black !important;
+    font-size: 12pt;
+    margin: 1cm;
+    line-height: 1.5;
+    text-align: left;
+    }
+header,footer,nav,video,input, .faq,form
+{
+display: none;
+}
+h1, h2, h3 {
+color: black !important;
+page-break-after: avoid;
+}
+img{
+    width: 50%;
+}
+button img{
+    width: 50% !important;
+}
+
+th, td {
+border: 1px solid #ffffff !important;
+padding: 8px;
+text-align: left;
+}
+
+th{
+background-color: #ffffff !important;
+color: black !important;
+}
+a{
+    text-decoration: none;
+}
+
+.mainpage ul li{
+    box-shadow: none;
+}
+body.trending{
+    background: none;
+}
